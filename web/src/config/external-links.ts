@@ -6,5 +6,5 @@ export const EXTERNAL_LINKS = {
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
   HAMAMATSU_COUNCIL:
-    "https://www.city.hamamatsu.hamamatsu.jp/",
+    "https://www.city.hamamatsu.shizuoka.jp/",
 } as const;

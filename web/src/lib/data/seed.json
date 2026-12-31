@@ -9,7 +9,7 @@
    "status": "held",
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/top.html",
    "sort_order": 1,
-   "summary": "2026年5月28日から6月24日まで開かれました。議案等21件（議案12件、選任・諮問4件、意見書5件）を収録しています。代表質問3人・一般質問8人の計11人が質問しました。正副議長選挙で議長に渥美誠議員、副議長に平野岳子議員が選出されました。議案第79・81・84号は賛成40・反対3で可決し、その他は全会一致でした（議員賛否一覧から集計）。答弁要旨は市議会だより第209号（2026年8月5日号）に掲載済みですが、本文転記はまだのため転記待ちです。"
+   "summary": "2026年5月28日から6月24日まで開かれました。議案等21件（議案12件、選任・諮問4件、意見書5件）を収録しています。代表質問3人・一般質問8人の計11人が質問しました。正副議長選挙で議長に渥美誠議員、副議長に平野岳子議員が選出されました。議案第79・81・84号は賛成40・反対3で可決し、その他は全会一致でした（議員賛否一覧から集計）。答弁要旨は市議会だより第209号（2026年8月5日号）から転記済みです。"
   },
   {
    "id": "r8-september",
@@ -20,7 +20,7 @@
    "status": "held",
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/top.html",
    "sort_order": 2,
-   "summary": "2026年9月7日から10月26日まで開かれました。議案等66件（議案45件、認定15件、選任2件、意見書4件）を収録しています。代表質問4人・一般質問5人の計9人が質問しました。議案第91・98・99・101号と認定第2・4・7・13号は賛成40・反対3で可決・認定し、その他は全会一致でした（議員賛否一覧から集計）。答弁要旨は市議会だより第210号（2026年12月5日号）に掲載済みですが、本文転記はまだのため転記待ちです。"
+   "summary": "2026年9月7日から10月26日まで開かれました。議案等66件（議案45件、認定15件、選任2件、意見書4件）を収録しています。代表質問4人・一般質問5人の計9人が質問しました。議案第91・98・99・101号と認定第2・4・7・13号は賛成40・反対3で可決・認定し、その他は全会一致でした（議員賛否一覧から集計）。答弁要旨は市議会だより第210号（2026年12月5日号）から転記済みです。"
   },
   {
    "id": "r8-november",
@@ -150,7 +150,7 @@
    "session_id": "r8-may",
    "number_label": "議案第88号",
    "kind": "議案",
-   "title": "訴えの提起について（浜松市企業立地促進事業費補助金返還請求）",
+   "title": "訴えの提起について（浜松市企業立地支援事業費補助金返還請求）",
    "result": "原案可決（全会一致）",
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173241/r0805giketukekka.pdf",
    "source_is_pdf": true,
@@ -2783,6 +2783,153 @@
    "summary": "「キャッシュレス決済のさらなる推進を求める意見書」は、令和8年11月定例会の公式審議結果等に意見書として掲載されています。結果は「可決」です。公式資料（浜松市公式ホームページ議会ページ）に基づきます。",
    "body": "「キャッシュレス決済のさらなる推進を求める意見書」は、令和8年11月定例会の公式審議結果等に意見書として掲載されています。結果は「可決」です。公式資料（浜松市公式ホームページ議会ページ）に基づきます。",
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0811tei/ikensho.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-01",
+   "level": "detailed",
+   "summary": "総額41億4000万円の一般会計補正予算で、賛成40・反対3で原案可決された。",
+   "body": "市議会だより第209号によると、水道料金減額期間の2026年9月30日使用分までの延長（2億8000万円）、農業者への農業用機器等導入補助（13億5941万円）、省エネ家庭用エアコン購入支援（1億2500万円）、部活動地域展開の地域クラブ運営モデル構築（2106万円）、指定管理者支援交付金（1700万円）、大久保地区でのバス乗り継ぎ実証実験（1281万円）、人口減少社会をテーマとしたフォーラム開催（495万円）などが盛り込まれた。常任委員会では、農業用機器等導入支援について一次募集168件への上乗せと追加募集、フォーラムの形式、バス実証運行の地点選定、部活動地域展開への企業支援などが質疑された。6月24日の本会議では1議員から本予算など3件に対する反対討論があり、採決の結果、賛成40・反対3で可決した。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-02",
+   "level": "detailed",
+   "summary": "雄踏総合体育館と雄踏総合公園の駐車場を一体的に利用できるようにする条例改正で、全会一致で原案可決された。",
+   "body": "議案説明資料によると、施設利用の向上を目的に、各施設の駐車場料金を納める対象から除く者として、互いの有料施設利用者を追加する。駐車場料金は1回310円で、2027年4月1日から施行される。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-03",
+   "level": "detailed",
+   "summary": "馬郡運動広場の有料化と雄踏グラウンドの利用料金見直しを行う条例改正で、賛成40・反対3で原案可決された。",
+   "body": "議案説明資料によると、受益者負担水準の適正化と同種施設間の料金差異解消のため、雄踏グラウンドは現行料金の1.5倍を上限に、全面2時間1640円から2460円、半面820円から1230円へ見直し、馬郡運動広場は有料化して同額とする。馬郡運動広場には12月29日から1月3日までの休場日も設ける。2027年4月1日施行。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-04",
+   "level": "detailed",
+   "summary": "駐車場等の利用に対する通勤手当を設ける条例改正で、全会一致で原案可決された。",
+   "body": "人事委員会の報告・勧告を踏まえ、国に準じて、自動車などで通勤し月極駐車場等を利用して料金を負担する職員に、月額5000円を超えない範囲で規則で定める額を支給する。2026年7月1日施行、同年4月1日から適用される。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-05",
+   "level": "detailed",
+   "summary": "地方税法改正に伴う市税条例改正で、全会一致で原案可決された。",
+   "body": "住宅借入金等特別税額控除の適用期限を2030年居住開始分まで延長するほか、肉用牛売却や優良住宅地等の課税特例の期限延長、特定一般用医薬品等購入費の医療費控除特例の継続、特定暗号資産の譲渡所得等への分離課税（税率100分の4）の新設、固定資産税の免税点見直し（家屋20万円から30万円、償却資産150万円から180万円）などを行う。施行日は規定ごとに異なる。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-06",
+   "level": "detailed",
+   "summary": "あらたまの湯の入浴料を見直し、温泉スタンド利用料区分を廃止する条例改正で、賛成40・反対3で原案可決された。",
+   "body": "利用料金の適正化のため、入浴料は大人1回730円から830円、小人360円から410円へ見直し、温泉スタンド利用料の区分は施設運営実態に合わせて廃止する。2027年4月1日施行。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-07",
+   "level": "detailed",
+   "summary": "教育職員の駐車場等利用に対する通勤手当を設ける条例改正で、全会一致で原案可決された。",
+   "body": "人事委員会の報告・勧告を踏まえ、国に準じて、自動車などで通勤し月極駐車場等を利用して料金を負担する教育職員に、月額5000円を超えない範囲で規則で定める額を支給する。2026年7月1日施行、同年4月1日から適用される。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-08",
+   "level": "detailed",
+   "summary": "横山小学校の光明小学校への統合に伴い、特別教室空調整備事業の契約金額を変更するもので、全会一致で原案可決された。",
+   "body": "対象は129校798教室から128校794教室へ減り、契約金額は91億4248万3475円から90億8242万1126円へ、6006万2349円減額される。事業期間は2024年12月20日から2039年3月31日まで。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-09",
+   "level": "detailed",
+   "summary": "旧浜松市勤労会館の解体工事請負契約で、全会一致で原案可決された。",
+   "body": "2026年3月に廃止した旧勤労会館（中央区城北一丁目、RC造4階建、延面積3577.49平方メートル）を解体するもので、契約金額は5億8080万円、一般競争入札により山𠮷建設株式会社と契約し、工期は2028年1月21日までとされた。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/c_gian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-10",
+   "level": "detailed",
+   "summary": "企業立地支援事業費補助金の返還を求める訴えの提起で、全会一致で原案可決された。",
+   "body": "市は、2017年に細川商店へ交付した補助金5335万5000円について、交付条件違反により2018年に交付決定を取り消して返還を求めたが、同社は破産し未返還となっている。事業と補助対象不動産を承継した株式会社HK.HOSOKAWAは実質的に同一法人であり返還を拒むことは信義則上できないとして、不動産の仮差押えを経て、残元金など合計1億2600万906円と加算金・遅延損害金の支払いを求める訴訟を提起する。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/j_tsuikagian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-11",
+   "level": "detailed",
+   "summary": "国の補正予算の物価高騰対応重点支援地方創生臨時交付金を活用する6億2000万円の追加補正予算で、全会一致で原案可決された。",
+   "body": "歳入歳出それぞれ6億2000万円を追加し、総額4442億8000万円とする。水道事業会計負担金2億8000万円、家庭用省エネエアコン導入支援1億2500万円、産業用ボイラー等エネルギー転換支援6250万円、地域農業パワーアップ支援1億5150万円、産業イノベーション支援100万円などが計上された。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/k_5tgian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-12",
+   "level": "detailed",
+   "summary": "水道料金減額に伴う水道事業会計の補正予算で、全会一致で原案可決された。",
+   "body": "一般会計補正予算（第3号）に水道事業会計負担金2億8000万円が計上され、水道料金の減額期間を2026年9月30日使用分まで延長する財源とされた。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/173881/k_5tgian.pdf"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-13",
+   "level": "detailed",
+   "summary": "「浜松市監査委員選任について」は全会一致で同意された人事案件である。",
+   "body": "市議会だより第209号によると、5月定例会では人事案件4件が審議され、人権擁護委員などの人事案件について同意した。公式の議決結果一覧と議員賛否一覧では全会一致とされている。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-14",
+   "level": "detailed",
+   "summary": "「浜松市固定資産評価員選任について」は全会一致で同意された人事案件である。",
+   "body": "市議会だより第209号によると、5月定例会では人事案件4件が審議され、人権擁護委員などの人事案件について同意した。公式の議決結果一覧と議員賛否一覧では全会一致とされている。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-15",
+   "level": "detailed",
+   "summary": "「浜松市職員懲戒審査委員会委員選任について」は全会一致で同意された人事案件である。",
+   "body": "市議会だより第209号によると、5月定例会では人事案件4件が審議され、人権擁護委員などの人事案件について同意した。公式の議決結果一覧と議員賛否一覧では全会一致とされている。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-16",
+   "level": "detailed",
+   "summary": "「人権擁護委員候補者推薦について」は全会一致で同意された人事案件である。",
+   "body": "市議会だより第209号によると、5月定例会では人事案件4件が審議され、人権擁護委員などの人事案件について同意した。公式の議決結果一覧と議員賛否一覧では全会一致とされている。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-17",
+   "level": "detailed",
+   "summary": "「消防団の持続可能な運営と地域防災力の強化に関する意見書」は可決された意見書である。",
+   "body": "意見書は、国や県等が実施すべき事項について議会の意思を意見としてまとめ、内閣総理大臣や関係行政機関などに対して提出するものである（市議会だより第209号）。5月定例会では意見書5件が可決され、国に対してその実現を要望した。番号は公式未公表のため「意見書」と表示している。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-18",
+   "level": "detailed",
+   "summary": "「ドナーミルクの利用拡大を求める意見書」は可決された意見書である。",
+   "body": "意見書は、国や県等が実施すべき事項について議会の意思を意見としてまとめ、内閣総理大臣や関係行政機関などに対して提出するものである（市議会だより第209号）。5月定例会では意見書5件が可決され、国に対してその実現を要望した。番号は公式未公表のため「意見書」と表示している。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-19",
+   "level": "detailed",
+   "summary": "「物流対策強化・自動運転施策の推進を求める意見書」は可決された意見書である。",
+   "body": "意見書は、国や県等が実施すべき事項について議会の意思を意見としてまとめ、内閣総理大臣や関係行政機関などに対して提出するものである（市議会だより第209号）。5月定例会では意見書5件が可決され、国に対してその実現を要望した。番号は公式未公表のため「意見書」と表示している。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-20",
+   "level": "detailed",
+   "summary": "「自動運転移動サービス等の社会実装に向けた環境整備を求める意見書」は可決された意見書である。",
+   "body": "意見書は、国や県等が実施すべき事項について議会の意思を意見としてまとめ、内閣総理大臣や関係行政機関などに対して提出するものである（市議会だより第209号）。5月定例会では意見書5件が可決され、国に対してその実現を要望した。番号は公式未公表のため「意見書」と表示している。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
+  },
+  {
+   "bill_id": "hamamatsu-r8-may-21",
+   "level": "detailed",
+   "summary": "「全てのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書」は可決された意見書である。",
+   "body": "意見書は、国や県等が実施すべき事項について議会の意思を意見としてまとめ、内閣総理大臣や関係行政機関などに対して提出するものである（市議会だより第209号）。5月定例会では意見書5件が可決され、国に対してその実現を要望した。番号は公式未公表のため「意見書」と表示している。",
+   "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/260805/kaketugian.html"
   }
  ],
  "general_questions": [
@@ -2803,7 +2950,7 @@
     "多様な大都市制度について",
     "本市の広報戦略について"
    ],
-   "answer_summary": null,
+   "answer_summary": "中心市街地の再生について、民間開発を後押しし、2026年11月に都市機能の併設に応じた容積率緩和制度の運用基準を公表するとともに、市街地再開発事業への補助制度の見直しを検討すると答えた。駅南まちづくり指針では、駅南北の共存や回遊性向上につながるよう、マーケット調査などを踏まえて土地利用転換の在り方を検討するとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 1
@@ -2821,7 +2968,7 @@
     "清掃工場付加価値事業等について",
     "佐鳴湖公園南岸の整備について"
    ],
-   "answer_summary": null,
+   "answer_summary": "自転車通行空間は、ネットワーク路線約121キロメートルを2030年度（令和11年度）完了を目途に整備し、2025年度末で約47キロメートル、進捗率約4割と答えた。2026年4月の道路交通法改正で左側通行の遵守が厳格化されたことなどを踏まえ、期間を含め計画を検証していくとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 2
@@ -2841,7 +2988,7 @@
     "学校遊具の設置意義と適正管理について",
     "学校給食の残食量と子どもたちの食育について"
    ],
-   "answer_summary": null,
+   "answer_summary": "外国人との共生について、多文化共生センターに年間約6千件の相談があり、多言語チラシや現地支援、通訳・翻訳サービス、自治会役員向け研修などで対応していると答えた。2026年度実施予定の日本人と外国人市民の意識実態調査の結果を多文化共生施策に反映していくとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 3
@@ -2857,7 +3004,7 @@
     "若者・女性に選ばれる浜松について",
     "市長が考える道の駅について"
    ],
-   "answer_summary": null,
+   "answer_summary": "駅南地区の再整備について、浜松駅南口からサザンクロス地区、河合楽器通り、市道掛塚砂山線の有機的な活用を検討し、回遊性や滞留を生み出す歩きたくなる通りを創出する取組を検討していくと答えた（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 4
@@ -2877,7 +3024,7 @@
     "リ・デザインにおける地域バスの位置づけと維持に向けた取り組みについて",
     "津波避難タワー・津波避難ビルについて"
    ],
-   "answer_summary": null,
+   "answer_summary": "若者に選ばれるまちづくりについて、市内企業への就職促進を図る協議会と、市内大学への進学促進に取り組むプラットフォームを設立し、進学から就職、キャリア形成までを見据えた推進体制を構築すると答えた（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 5
@@ -2895,7 +3042,7 @@
     "介護諸課題について",
     "地球温暖化対策について"
    ],
-   "answer_summary": null,
+   "answer_summary": "天竜川堤防の沈下・決壊による被害想定について、県の第4次地震被害想定では堤防沈下を考慮して計算され、津波浸水は河口部のみとなっていると答えた。第5次被害想定の策定後は、県の想定に基づき必要に応じて市の津波避難計画などに反映していくとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 6
@@ -2913,7 +3060,7 @@
     "天竜区の森林資源を活用したセルロースナノファイバーについて",
     "教職員の働き方改革について"
    ],
-   "answer_summary": null,
+   "answer_summary": "職場におけるジェンダーギャップ解消について、背景にあるジェンダーバイアスの解消が重要とし、2026年度に市内企業と従業員双方を対象とした実態調査を行い、結果を踏まえて誰もが安心して働き続けられる職場環境づくりを進めると答えた（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 7
@@ -2932,7 +3079,7 @@
     "少子化・人口減少に伴う施設の統廃合後の地域について",
     "行政区再編後の行政サービスと地域について"
    ],
-   "answer_summary": null,
+   "answer_summary": "細江地区の豪雨対策について、刑部川では2026年度に内水対策施設の詳細設計を行い、三和川は2025年度末までに河道掘削を完了したと答えた。細江地区5つの排水機場の排水管理システムは、県と連携し早期導入を目指すとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 8
@@ -2953,7 +3100,7 @@
     "公共施設における暑熱環境対策について",
     "行政DXによるプッシュ型市民サービスの在り方について"
    ],
-   "answer_summary": null,
+   "answer_summary": "こどもの主体性の育成について、教職員が対話を支える伴走者となり、こどもが実社会や地域とつながる機会を確保すると答えた。教職員の意識を一斉指導から伴走支援へ転換するため、優れた取組の横展開や研修で資質能力の向上を図るとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 9
@@ -2969,7 +3116,7 @@
     "浜松市の相談事業～特に困難を抱える女性支援相談について～",
     "愛護動物と共生するまちづくりのために"
    ],
-   "answer_summary": null,
+   "answer_summary": "中心市街地のまちづくりに福祉の視点を取り入れることについて、誰もが安全・安心・快適に過ごせる中心市街地の実現とにぎわい創出につながると答えた。庁内連携を強化し、多様な人々を包摂する居場所として機能するようまちづくりを進めるとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 10
@@ -2991,7 +3138,7 @@
     "森林資源の価値化と林業振興について",
     "本市のポテンシャルについて"
    ],
-   "answer_summary": null,
+   "answer_summary": "浜松いなさIC周辺への木材関連拠点の誘致について、同地は高速道路の結節点として物流施設や木材・木製品製造業の立地優位性が高まると答えた。企業の生産設備投資などへの支援を行い、企業立地の実現に向けて積極的に取り組むとした（市議会だより第209号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0805tei/shitumon.html",
    "sort_order": 11
@@ -3014,7 +3161,7 @@
     "発達支援学級（肢体不自由）の体制充実について",
     "学級編制基準の運用と低学年への学校支援員配置について"
    ],
-   "answer_summary": null,
+   "answer_summary": "政策共創型大学連携について、大学・地域連携プラットフォームで若手研究者の研究成果を活用した地域課題解決などを実施していると答えた。2026年8月に浜松医科大学と連名で全国Town＆Gown構想推進協議会に加入し、今後は他大学にも広げていくとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 1
@@ -3035,7 +3182,7 @@
     "森林J-クレジットの地産地消について",
     "特別の理由による任意予防接種費用助成事業について"
    ],
-   "answer_summary": null,
+   "answer_summary": "大規模災害時の公用車両確保について、日本カーシェアリング協会の災害時返却カーリース自治体プランへの加入を検討していると答えた。自動車関連団体との災害連携協定と併せて、車両確保に向けた取組の充実を図るとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 2
@@ -3055,7 +3202,7 @@
     "AIの庁内活用について",
     "学校教育における生成AIの利活用について"
    ],
-   "answer_summary": null,
+   "answer_summary": "浜北天竜バイパスの船明までの延伸について、阿蔵山産業用地区間の整備は2026年度末に事業費ベースで8割となる見込みと答えた。延伸は必要性が高いと認識し、現道を活用した暫定的な道路ネットワーク構築も視野に検討を進めるとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 3
@@ -3074,7 +3221,7 @@
     "市営墓園・墓地経営について",
     "福祉のまち浜松を目指して"
    ],
-   "answer_summary": null,
+   "answer_summary": "職務上請求の手数料について、2027年度中のキャッシュレス決済導入を目指して検討を進めると答えた。オンライン化については国が共通化推進方針を定めたところであり、国に早期実現を要望していくとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 4
@@ -3092,7 +3239,7 @@
     "訪問理美容への支援について",
     "ビーチ・マリンスポーツの聖地としての海岸利用環境の整備について"
    ],
-   "answer_summary": null,
+   "answer_summary": "ビーチ・マリンスポーツの環境整備について、遠州灘海浜公園の利用ニーズが拡大しており、県や関係団体の意見などを参考に、沿岸部を含めた一体利用を考慮した公園整備を検討すると答えた。海岸周辺環境は白羽地区を中心に段階的な充実を図るとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 5
@@ -3109,7 +3256,7 @@
     "管理不全となる空き家と太陽光発電施設",
     "高齢者が地域でつながり、支え合う地域共生社会について"
    ],
-   "answer_summary": null,
+   "answer_summary": "舘山寺エリアのナイトタイムコンテンツについて、2026年度にナイトタイムエコノミー促進事業費補助金を新設し、同エリアからの提案事業の実施に向け準備していると答えた。志ぶき橋や舘山寺でのイルミネーション、門前通りでのナイトマーケットも検討しているとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 6
@@ -3127,7 +3274,7 @@
     "会計年度任用職員の処遇改善について",
     "PFAS対策について"
    ],
-   "answer_summary": null,
+   "answer_summary": "平和都市宣言について、その理念に強く共感し、広島市平和記念式典への生徒参列の機会を確保するなど平和都市としての取組を実践していくと答えた。核兵器禁止条約への署名・批准は国が適切に判断すべきとした（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 7
@@ -3144,7 +3291,7 @@
     "行政手続における利用者視点のサービス改善について",
     "浜松オートレース場の持続可能な運営と新たな来場者層の獲得について"
    ],
-   "answer_summary": null,
+   "answer_summary": "若者のライフデザイン支援について、未来の自分を考える講座にグループワークを新たに取り入れ、結婚や子育てに伴う生活を具体的にシミュレーションできるよう講座内容の充実を図ると答えた（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 8
@@ -3163,7 +3310,7 @@
     "市民生活の変化について",
     "地域活性化について"
    ],
-   "answer_summary": null,
+   "answer_summary": "浜松まつりの継承について、凧揚げ技術伝承会などと合わせ、若者が気軽に関わる取組に挑戦すると答えた。市の御殿屋台は、浜松まつり期間の中心部での展示も検討し、観光客がまつりの醍醐味を味わえる活用を検討していくと答えた（市議会だより第210号）。",
    "notice_only": false,
    "source_url": "https://www.city.hamamatsu.shizuoka.jp/gikai/r0809tei/shitumon.html",
    "sort_order": 9

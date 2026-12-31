@@ -52,7 +52,7 @@ export default async function HomePage() {
           ))}
         </ul>
         <p>
-          <a href="https://www.city.hamamatsu.hamamatsu.jp/">
+          <a href="https://www.city.hamamatsu.shizuoka.jp/">
             浜松市議会公式サイト（外部リンク）
           </a>
         </p>

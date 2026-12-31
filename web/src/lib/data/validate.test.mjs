@@ -22,7 +22,7 @@ test("seed has sessions, bills, general questions and councilors", () => {
 
 test("every record has an official source URL and worded result", () => {
   for (const b of seed.bills) {
-    // 浜松市議会公式サイト（www.city.hamamatsu.hamamatsu.jp）の資料のみを根拠にする。
+    // 浜松市議会公式サイト（www.city.hamamatsu.shizuoka.jp）の資料のみを根拠にする。
     assert.match(b.source_url, /^https?:\/\//);
     assert.ok(b.result && b.result !== "ー" && b.result !== "-");
     assert.ok(b.id && b.title && b.number_label);
@@ -32,4 +32,15 @@ test("every record has an official source URL and worded result", () => {
     assert.ok(q.topics.length >= 1);
   }
   assert.equal(new Set(seed.bills.map((b) => b.id)).size, seed.bills.length);
+});
+
+test("general questions have sequential sort_order within session", () => {
+  const bySession = new Map();
+  for (const q of seed.general_questions) {
+    if (!bySession.has(q.session_id)) bySession.set(q.session_id, []);
+    bySession.get(q.session_id).push(q.sort_order);
+  }
+  for (const orders of bySession.values()) {
+    assert.deepEqual([...orders].sort((a, b) => a - b), orders.map((_, i) => i + 1));
+  }
 });
